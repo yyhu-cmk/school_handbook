@@ -1,0 +1,11 @@
+# RAG-3 商学院学生手册智能问答系统
+# 精简依赖
+
+dashscope>=1.25
+streamlit>=1.32
+faiss-cpu>=1.9
+pymupdf>=1.27
+pandas>=2.2
+python-dotenv>=0.21
+tenacity>=8.2
+click>=8.1
